@@ -1,6 +1,6 @@
 Welcome to the meteor-webpack-react wiki!
 
-Checkout the individual guides to help you get started:
+Checkout the guides to help you get started:
 
 
 - [How it works] [1]
