@@ -9,7 +9,7 @@ FlowRouter.wait();
 
 Next in the file that you setup your routes place this call *after* your routes are defined:
 
-```
+```javascript
 // FlowRouter is now ready to go
 FlowRouter.initialize();
 ```
