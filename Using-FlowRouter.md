@@ -22,14 +22,14 @@ Full example of routes:
 FlowRouter.route('/', {
     name: "Home",
     action: function(params, queryParams) {
-      console.log("Hello World!")
+      console.log("Home Page")
     },
 });
 
 FlowRouter.route('/about', {
     name: "About",
     action: function(params, queryParams) {
-      console.log("Hello World!")
+      console.log("About page")
     },
 });
 
