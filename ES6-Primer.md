@@ -4,4 +4,4 @@ You'll see ES6 code a lot in the examples. If you haven't learned ES6 yet these 
 
 - [Get Started with ECMAScript 6](http://blog.teamtreehouse.com/get-started-ecmascript-6)
 
-- [Video - If you wish to learn ES6/2015 from scratch, you must first invent the universe](https://www.youtube.com/watch?v=DN4yLZB1vUQ)
+- [Video - ES6: The future is now](https://www.youtube.com/watch?v=Hjkc9m9vYCU)
